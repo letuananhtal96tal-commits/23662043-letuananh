@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Trường Cao Đẳng Kinh Tế TP.HCM</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    /* Header trên cùng */
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 50px;
+    }
+    .top-header a {
+      text-decoration: none;
+      color: black;
+      margin-right: 20px;
+      font-size: 14px;
+    }
+    .top-header a.active {
+      color: red;
+      font-weight: bold;
+    }
+    /* Logo và tên trường */
+    .logo-section {
+      display: flex;
+      align-items: center;
+    }
+    .logo-section img {
+      height: 50px;
+      margin-right: 10px;
+    }
+    .logo-section h1 {
+      font-size: 16px;
+      margin: 0;
+      line-height: 1.2;
+      color: #800000;
+    }
+    .logo-section h1 span {
+      font-size: 12px;
+      color: #444;
+      font-weight: normal;
+    }
+
+    /* Ô tìm kiếm */
+    .search-box {
+      display: flex;
+      align-items: center;
+    }
+    .search-box input {
+      border: none;
+      border-bottom: 1px solid #ccc;
+      outline: none;
+      padding: 5px;
+    }
+    .search-box i {
+      color: red;
+      margin-right: 5px;
+      cursor: pointer;
+    }
+
+    /* Thanh menu chính */
+    nav {
+      background-color: #a52828;
+    }
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      position: relative;
+    }
+    nav ul li a {
+      display: block;
+      padding: 12px 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      background-color: #8b1f1f;
+    }
+
+    /* Dropdown */
+    nav ul li ul {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #a52828;
+      display: none;
+      min-width: 180px;
+      z-index: 1000;
+    }
+    nav ul li ul li a {
+      padding: 10px 15px;
+      font-weight: normal;
+    }
+    nav ul li ul li a:hover {
+      background-color: #8b1f1f;
+    }
+    nav ul li:hover > ul {
+      display: block;
+    }
+
+    /* Mũi tên chỉ xuống */
+    nav ul li a::after {
+      content: " ▼";
+      font-size: 12px;
+      display: inline-block;
+      margin-left: 5px;
+    }
+    nav ul li:not(:has(ul)) a::after {
+      content: "";
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Thanh trên cùng -->
+  <div class="top-header">
+    <div>
+      <a href="#" class="active">TRANG CHỦ</a>
+      <a href="#">EGOV</a>
+      <a href="#">SINH VIÊN</a>
+    </div>
+    <div class="logo-section">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_DHKTTPHCM.png/120px-Logo_DHKTTPHCM.png" alt="Logo">
+      <h1>
+        TRƯỜNG CAO ĐẲNG KINH TẾ THÀNH PHỐ HỒ CHÍ MINH<br>
+        <span>HO CHI MINH CITY COLLEGE OF ECONOMICS</span>
+      </h1>
+    </div>
+    <div class="search-box">
+      <i>🔍</i>
+      <input type="text" placeholder="Tìm kiếm">
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <nav>
+    <ul>
+      <li><a href="#">GIỚI THIỆU</a>
+        <ul>
+          <li><a href="#">Lịch sử hình thành</a></li>
+          <li><a href="#">Sứ mệnh - Tầm nhìn</a></li>
+          <li><a href="#">Cơ sở vật chất</a></li>
+        </ul>
+      </li>
+      <li><a href="#">TIN TỨC – SỰ KIỆN</a></li>
+      <li><a href="#">TUYỂN SINH</a>
+        <ul>
+          <li><a href="#">Hệ Cao đẳng</a></li>
+          <li><a href="#">Liên thông</a></li>
+          <li><a href="#">Vừa học vừa làm</a></li>
+        </ul>
+      </li>
+      <li><a href="#">CÔNG KHAI GIÁO DỤC</a>
+        <ul>
+          <li><a href="#">Thông báo</a></li>
+          <li><a href="#">Minh bạch tài chính</a></li>
+        </ul>
+      </li>
+      <li><a href="#">CƠ CẤU TỔ CHỨC</a>
+        <ul>
+          <li><a href="#">Ban giám hiệu</a></li>
+          <li><a href="#">Các khoa - phòng</a></li>
+        </ul>
+      </li>
+      <li><a href="#">LIÊN KẾT</a>
+        <ul>
+          <li><a href="#">Trang đối tác</a></li>
+          <li><a href="#">Hợp tác quốc tế</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+</body>
+</html>
